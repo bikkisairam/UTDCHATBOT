@@ -1,0 +1,9 @@
+# Repository quality contract (see docs/QUALITY-CONTRACT.md in the orchestration platform).
+# Phase 1 minimum: the app must at least compile. Add real test gates as tests are added.
+version = 1
+
+[[gates]]
+name = "syntax"
+command = ["python", "-m", "py_compile", "app.py"]
+required = true
+timeout_seconds = 60
