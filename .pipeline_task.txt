@@ -1,0 +1,5 @@
+[TEST] Orchestrator end-to-end check: add a note to the README (safe to close)
+
+Test ticket created during the orchestrator redesign end-to-end check. Safe to close or delete.
+
+Add a short Markdown note at the very top of `readme.md` saying: "Last checked by the NDC Orchestrator end-to-end test." Edit only that one file.
