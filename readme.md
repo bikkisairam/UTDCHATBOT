@@ -1,5 +1,5 @@
-<!-- checked by the NDC Orchestrator CI-fix test -->
-# UT Dallas RAG Chatbot 
+# UT Dallas RAG Chatbot  
+<!-- checked by the NDC Orchestrator CI-fix test -->  
 
 An end-to-end Retrieval-Augmented Generation (RAG) chatbot for University of Texas at Dallas content, built entirely in a Jupyter/Colab notebook with a Gradio interface.
 
